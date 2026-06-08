@@ -1,0 +1,3 @@
+
+const API_URL = "http://4.224.186.213/evaluation-service/notifications";
+module.exports = { API_URL };
